@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Banarasi Silk Saree",
+    "category": "Sarees",
+    "price": "₹2,499",
+    "image": "images/saree-01.jpg",
+    "soldOut": false
+  },
+  {
+    "name": "Anarkali Ethnic Set",
+    "category": "Ethnic Wear",
+    "price": "₹1,899",
+    "image": "images/ethnic-01.jpg"
+  },
+  {
+    "name": "Printed Cotton Top",
+    "category": "Tops",
+    "price": "₹699",
+    "image": "images/top-01.jpg"
+  },
+  {
+    "name": "Pure Cotton Cloth Material (2.5m)",
+    "category": "Cloth Material",
+    "price": "₹549",
+    "image": "images/material-01.jpg"
+  }
+]

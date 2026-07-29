@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monya Boutique — Sarees, Ethnic Wear & Fabric | India</title>
+<meta name="description" content="Monya Boutique — handpicked sarees, ethnic wear, cloth material and tops. Shop online via WhatsApp or Instagram @monya_boutique08.">
+<meta name="keywords" content="Monya Boutique, sarees online, ethnic wear, cloth material, tops, women's clothing India, boutique">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://monyaboutique08.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Monya Boutique — Sarees, Ethnic Wear & Fabric">
+<meta property="og:description" content="Handpicked sarees, ethnic wear, cloth material and tops. Message us on WhatsApp or Instagram to shop.">
+<meta property="og:url" content="https://monyaboutique08.github.io/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "Monya Boutique",
+  "description": "Sarees, ethnic wear, cloth material and tops.",
+  "telephone": ["+91 9246669788", "+91 9666764455"],
+  "sameAs": ["https://instagram.com/monya_boutique08"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "404, Supriya Towers, Woodnagar",
+    "addressLocality": "Chirala",
+    "addressRegion": "Andhra Pradesh",
+    "addressCountry": "IN"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --wine:#6a1b3a;
+    --wine-deep:#4a1029;
+    --gold:#c69a3d;
+    --ivory:#faf3e8;
+    --peacock:#1f4b45;
+    --blush:#f1dcd6;
+    --ink:#2a1620;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:'Jost',sans-serif;
+    font-weight:300;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+
+  h1,h2,h3,.display{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:600;
+    letter-spacing:.01em;
+  }
+
+  a{color:inherit;text-decoration:none;}
+
+  .eyebrow{
+    font-size:.72rem;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:var(--gold);
+    font-weight:500;
+  }
+
+  /* ---- Zari border motif (signature element) ---- */
+  .zari-border{
+    width:100%;
+    height:22px;
+    background-image:
+      radial-gradient(circle at 10px 11px, var(--gold) 0 3px, transparent 3.5px),
+      linear-gradient(90deg, transparent 0, transparent 9px, var(--gold) 9px, var(--gold) 11px, transparent 11px, transparent 20px);
+    background-size:20px 22px;
+    background-repeat:repeat-x;
+    background-position:center;
+    opacity:.85;
+  }
+  .zari-border.dark{ filter:brightness(1.4); }
+
+  /* ---- Header ---- */
+  header{
+    background:var(--wine);
+    color:var(--ivory);
+    padding:2.2rem 6vw 2.4rem;
+    position:relative;
+  }
+  .nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    max-width:1100px;
+    margin:0 auto;
+  }
+  .brand{
+    font-size:1.5rem;
+    letter-spacing:.04em;
+  }
+  .nav-links{
+    display:flex;
+    gap:2rem;
+    font-size:.85rem;
+    letter-spacing:.05em;
+  }
+  .nav-links a{opacity:.85;transition:opacity .2s;}
+  .nav-links a:hover{opacity:1;}
+
+  /* ---- Hero ---- */
+  .hero{
+    background:var(--wine);
+    color:var(--ivory);
+    text-align:center;
+    padding:4.5rem 6vw 5.5rem;
+    position:relative;
+  }
+  .hero .eyebrow{color:var(--blush);opacity:.8;}
+  .hero h1{
+    font-size:clamp(2.6rem, 7vw, 5rem);
+    margin:.6rem 0 1rem;
+    font-style:italic;
+  }
+  .hero p{
+    max-width:520px;
+    margin:0 auto 2.2rem;
+    font-size:1.05rem;
+    color:var(--blush);
+    font-weight:300;
+  }
+  .cta-row{
+    display:flex;
+    gap:1rem;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:.5rem;
+    padding:.9rem 1.8rem;
+    border-radius:2px;
+    font-size:.85rem;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    border:1px solid var(--gold);
+    transition:transform .2s, background .2s;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-solid{background:var(--gold);color:var(--wine-deep);font-weight:500;}
+  .btn-outline{color:var(--ivory);}
+
+  /* ---- Categories ---- */
+  .categories{
+    padding:5rem 6vw;
+    max-width:1100px;
+    margin:0 auto;
+  }
+  .section-head{text-align:center;margin-bottom:3rem;}
+  .section-head h2{font-size:clamp(2rem,4vw,2.8rem);margin-top:.4rem;}
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:1.6rem;
+  }
+  .card{
+    background:#fff;
+    border:1px solid rgba(106,27,58,.12);
+    padding:2.4rem 1.6rem;
+    text-align:center;
+    position:relative;
+    transition:box-shadow .25s, transform .25s;
+  }
+  .card:hover{box-shadow:0 14px 30px rgba(106,27,58,.14);transform:translateY(-4px);}
+  .card-icon{
+    width:52px;height:52px;margin:0 auto 1.2rem;
+    color:var(--wine);
+  }
+  .card h3{font-size:1.5rem;color:var(--wine-deep);margin-bottom:.5rem;}
+  .card p{font-size:.88rem;color:#6b5560;}
+
+  /* ---- Showcase ---- */
+  .showcase{
+    padding:5rem 6vw;
+    max-width:1180px;
+    margin:0 auto;
+  }
+  .product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+    gap:1.6rem;
+  }
+  .product-card{
+    background:#fff;
+    border:1px solid rgba(106,27,58,.12);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    transition:box-shadow .25s, transform .25s;
+  }
+  .product-card:hover{box-shadow:0 14px 30px rgba(106,27,58,.14);transform:translateY(-4px);}
+  .product-photo{
+    width:100%;
+    aspect-ratio:4/5;
+    background:
+      repeating-linear-gradient(45deg, var(--blush) 0 10px, #f6e6e0 10px 20px);
+    position:relative;
+    overflow:hidden;
+  }
+  .product-photo img{
+    width:100%;height:100%;
+    object-fit:cover;
+    display:block;
+  }
+  .product-photo .placeholder-label{
+    position:absolute;inset:0;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Cormorant Garamond',serif;
+    font-style:italic;
+    color:var(--wine);
+    font-size:1rem;
+    text-align:center;
+    padding:1rem;
+  }
+  .product-info{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;gap:.4rem;}
+  .product-cat{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);}
+  .product-name{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.3rem;color:var(--wine-deep);}
+  .product-price{font-size:.9rem;color:#6b5560;margin-bottom:.5rem;}
+  .product-enquire{
+    margin-top:auto;
+    display:inline-block;
+    text-align:center;
+    padding:.6rem 1rem;
+    font-size:.78rem;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    background:var(--wine);
+    color:var(--ivory);
+    transition:background .2s;
+  }
+  .product-enquire:hover{background:var(--wine-deep);}
+  .showcase-empty{
+    text-align:center;
+    color:#8a7680;
+    font-size:.95rem;
+    padding:2rem;
+    border:1px dashed rgba(106,27,58,.25);
+  }
+
+  .product-card.sold-out .product-photo{filter:grayscale(60%) brightness(.75);}
+  .sold-out-badge{
+    position:absolute;
+    top:10px;right:10px;
+    background:var(--wine-deep);
+    color:var(--ivory);
+    font-size:.66rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    padding:.35rem .7rem;
+    z-index:2;
+  }
+  .product-enquire.is-sold-out{
+    background:#8a7680;
+  }
+  .product-enquire.is-sold-out:hover{background:#6b5d63;}
+
+  /* ---- About strip ---- */
+  .about{
+    background:var(--peacock);
+    color:var(--ivory);
+    padding:4.5rem 6vw;
+    text-align:center;
+  }
+  .about .eyebrow{color:var(--gold);}
+  .about h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:.6rem 0 1.2rem;font-style:italic;}
+  .about p{max-width:600px;margin:0 auto;color:#dbe9e4;font-size:1rem;}
+
+  /* ---- Contact ---- */
+  .contact{
+    padding:5rem 6vw;
+    max-width:800px;
+    margin:0 auto;
+    text-align:center;
+  }
+  .contact-methods{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:1.4rem;
+    margin-top:2.4rem;
+  }
+  .contact-card{
+    flex:1 1 220px;
+    max-width:260px;
+    border:1px solid rgba(106,27,58,.15);
+    padding:2rem 1.2rem;
+    background:#fff;
+  }
+  .contact-card .label{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem;display:block;}
+  .contact-card .value{font-size:1.15rem;color:var(--wine-deep);font-family:'Cormorant Garamond',serif;font-weight:600;}
+  .contact-card a.value{display:block;transition:opacity .2s;}
+  .contact-card a.value:hover{opacity:.7;}
+
+  /* ---- Floating WhatsApp ---- */
+  .float-wa{
+    position:fixed;
+    bottom:22px;right:22px;
+    width:58px;height:58px;
+    background:#25D366;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 6px 18px rgba(0,0,0,.25);
+    z-index:99;
+    transition:transform .2s;
+  }
+  .float-wa:hover{transform:scale(1.08);}
+  .float-wa svg{width:28px;height:28px;fill:#fff;}
+
+  /* ---- Footer ---- */
+  footer{
+    background:var(--wine-deep);
+    color:var(--blush);
+    text-align:center;
+    padding:2.6rem 6vw 2rem;
+    font-size:.82rem;
+  }
+  footer .brand{font-size:1.1rem;color:var(--ivory);margin-bottom:.6rem;display:block;font-family:'Cormorant Garamond',serif;}
+
+  @media (max-width:600px){
+    .nav-links{display:none;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;}
+  }
+
+  :focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand display">Monya Boutique</div>
+    <nav class="nav-links">
+      <a href="#collections">Collections</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="zari-border"></div>
+
+<section class="hero">
+  <div class="eyebrow">Est. for the modern Indian wardrobe</div>
+  <h1 class="display">Monya Boutique</h1>
+  <p>Handpicked sarees, ethnic wear, tops &amp; cloth material — chosen the way you'd choose them yourself, one piece at a time.</p>
+  <div class="cta-row">
+    <a class="btn btn-solid" href="https://wa.me/919246669788" target="_blank" rel="noopener">Shop on WhatsApp</a>
+    <a class="btn btn-outline" href="https://instagram.com/monya_boutique08" target="_blank" rel="noopener">Follow @monya_boutique08</a>
+  </div>
+</section>
+
+<div class="zari-border dark"></div>
+
+<section class="categories" id="collections">
+  <div class="section-head">
+    <div class="eyebrow">What we carry</div>
+    <h2 class="display">Our Collections</h2>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 6c4 3 12 3 16 0M4 6l2 14h12l2-14M4 6c0-2 3-3 4-3M20 6c0-2-3-3-4-3"/></svg>
+      <h3>Sarees</h3>
+      <p>Silk, cotton &amp; blended weaves for every occasion.</p>
+    </div>
+    <div class="card">
+      <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M9 3l3 2 3-2 2 4-2 2v11H7V9L5 7z"/></svg>
+      <h3>Ethnic Wear</h3>
+      <p>Kurtas, suits &amp; sets for festive and everyday grace.</p>
+    </div>
+    <div class="card">
+      <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 3v4M15 3v4"/></svg>
+      <h3>Cloth Material</h3>
+      <p>Unstitched fabric bundles, chosen for texture and drape.</p>
+    </div>
+    <div class="card">
+      <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M8 3h8l1 5-2 1v12H9V9L7 8z"/></svg>
+      <h3>Tops</h3>
+      <p>Everyday and dressy tops that pair with anything.</p>
+    </div>
+  </div>
+</section>
+
+<div class="zari-border dark"></div>
+
+<section class="showcase" id="showcase">
+  <div class="section-head">
+    <div class="eyebrow">Fresh in</div>
+    <h2 class="display">Showcase</h2>
+  </div>
+  <div class="product-grid" id="product-grid">
+    <div class="showcase-empty">Loading latest pieces…</div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="eyebrow">Why Monya</div>
+  <h2 class="display">Curated, not mass-produced</h2>
+  <p>Every piece at Monya Boutique is picked in small batches, so you're rarely wearing what everyone else is. We ship across India — message us on WhatsApp or Instagram and we'll help you find the right piece.</p>
+</section>
+
+<div class="zari-border"></div>
+
+<section class="contact" id="contact">
+  <div class="section-head">
+    <div class="eyebrow">Get in touch</div>
+    <h2 class="display">Let's Talk</h2>
+  </div>
+  <div class="contact-methods">
+    <div class="contact-card">
+      <span class="label">WhatsApp / Call</span>
+      <a class="value" href="https://wa.me/919246669788" target="_blank" rel="noopener">+91 92466 69788</a>
+    </div>
+    <div class="contact-card">
+      <span class="label">WhatsApp / Call</span>
+      <a class="value" href="https://wa.me/919666764455" target="_blank" rel="noopener">+91 96667 64455</a>
+    </div>
+    <div class="contact-card">
+      <span class="label">Instagram</span>
+      <a class="value" href="https://instagram.com/monya_boutique08" target="_blank" rel="noopener">@monya_boutique08</a>
+    </div>
+    <div class="contact-card">
+      <span class="label">Visit Us</span>
+      <span class="value" style="font-size:1.05rem;">404, Supriya Towers<br>Woodnagar, Chirala<br>Andhra Pradesh</span>
+    </div>
+  </div>
+  <p style="margin-top:1.6rem;font-size:.85rem;color:#8a7680;letter-spacing:.02em;">Please call or WhatsApp before visiting the store.</p>
+</section>
+
+<footer>
+  <span class="brand">Monya Boutique</span>
+  Sarees · Ethnic Wear · Cloth Material · Tops — India<br>
+  &copy; <span id="year"></span> Monya Boutique. All rights reserved.
+</footer>
+
+<a class="float-wa" href="https://wa.me/919246669788" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.702 4.607 1.912 6.47L4 29l7.72-1.87A11.94 11.94 0 0016.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm6.29 16.86c-.27.76-1.34 1.4-2.19 1.58-.58.12-1.34.22-3.9-.84-3.27-1.35-5.37-4.65-5.53-4.87-.16-.22-1.32-1.76-1.32-3.36 0-1.6.84-2.38 1.14-2.71.3-.33.66-.41.88-.41h.62c.2 0 .47-.08.73.56.27.65.92 2.25 1 2.41.08.16.13.35.02.57-.1.22-.16.36-.31.55-.16.2-.33.45-.47.6-.16.16-.32.34-.14.66.18.32.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.5 1.54.32.16.5.13.69-.08.19-.2.8-.93 1.01-1.25.21-.32.42-.27.7-.16.28.11 1.79.85 2.1 1 .31.16.51.24.59.37.08.14.08.8-.19 1.56z"/></svg>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  fetch('products.json?_=' + Date.now())
+    .then(function(res){ return res.json(); })
+    .then(function(products){
+      var grid = document.getElementById('product-grid');
+      if(!products || !products.length){
+        grid.innerHTML = '<div class="showcase-empty">New pieces coming soon — check back shortly.</div>';
+        return;
+      }
+      grid.innerHTML = '';
+      products.forEach(function(p){
+        var card = document.createElement('div');
+        var soldOut = p.soldOut === true;
+        card.className = 'product-card' + (soldOut ? ' sold-out' : '');
+
+        var waMsg = encodeURIComponent(
+          soldOut
+            ? 'Hi! I saw "' + p.name + '" is sold out on your showcase — please let me know if it\'ll be restocked.'
+            : 'Hi! I\'m interested in "' + p.name + '" from your showcase. Is it available?'
+        );
+
+        card.innerHTML =
+          '<div class="product-photo">' +
+            (soldOut ? '<span class="sold-out-badge">Sold Out</span>' : '') +
+            '<div class="placeholder-label">' + p.name + '</div>' +
+            '<img src="' + p.image + '" alt="' + p.name + '" loading="lazy" ' +
+              'onload="this.previousElementSibling.style.display=\'none\'" ' +
+              'onerror="this.style.display=\'none\'">' +
+          '</div>' +
+          '<div class="product-info">' +
+            '<span class="product-cat">' + (p.category || '') + '</span>' +
+            '<span class="product-name">' + p.name + '</span>' +
+            (p.price ? '<span class="product-price">' + p.price + '</span>' : '') +
+            '<a class="product-enquire' + (soldOut ? ' is-sold-out' : '') + '" href="https://wa.me/919246669788?text=' + waMsg + '" target="_blank" rel="noopener">' +
+              (soldOut ? 'Ask About Restock' : 'Enquire on WhatsApp') +
+            '</a>' +
+          '</div>';
+        grid.appendChild(card);
+      });
+    })
+    .catch(function(){
+      document.getElementById('product-grid').innerHTML =
+        '<div class="showcase-empty">New pieces coming soon — check back shortly.</div>';
+    });
+</script>
+
+</body>
+</html>
